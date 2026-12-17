@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Sabai (trial)",
+  "version": "0.0.1",
+  "description": "Sabai works in the tab you hand over, and asks before it submits anything.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAuOItHa7C/uM+0ORKegeysAthY6z7WN6vWrSfcOwWKned2Hhquosa2Wy1DKFMK8QcIfekU4/eZ2wZZKJEZFRtESEWHkhiCCPDn4hdlPEacPBdrcpNuqsuQzhJSh6ENsFCfdKnGUpeq1UkxOUv++cZMqZVkxX6nRzOgnVznhQrGaSYC+al3bmcjUj0jAY2w3n7I10eMi3i18UMrwx4aP8JKfhQkI/m5g4sPcxVGWJB1VaKnClriqhnOZbwV4KFF6qDfhdOx67PlpfN5gDCEgg+gElM/F2KpLhQC1sGH18vG7A4OsoQyRC8wy6pVzt/jLn26Wl3nT6BGqtfAVivpXy1ewIDAQAB",
+  "minimum_chrome_version": "116",
+  "permissions": ["activeTab", "scripting", "sidePanel", "nativeMessaging"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Hand this tab to Sabai" },
+  "side_panel": { "default_path": "panel.html" }
+}

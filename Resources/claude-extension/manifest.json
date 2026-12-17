@@ -1,0 +1,19 @@
+{
+  "manifest_version": "0.3",
+  "name": "sabai-reader",
+  "display_name": "Sabai Reader (test)",
+  "version": "0.1.0",
+  "description": "Opens one public web page in a small Sabai window and gives its text to Claude. It only reads.",
+  "long_description": "A first test. Sabai opens a public https page in an empty window on this Mac and gives its visible text and links to Claude. It cannot press, type, sign in or buy. It does not hand over mailboxes, or pages that ask for a password, a code or a card. What Claude reads goes to Anthropic as part of your chat.",
+  "author": { "name": "Sabai", "url": "https://sabainow.com" },
+  "homepage": "https://sabainow.com",
+  "license": "Apache-2.0",
+  "icon": "icon.png",
+  "server": {
+    "type": "binary",
+    "entry_point": "server/SabaiReader.app/Contents/MacOS/SabaiReader",
+    "mcp_config": { "command": "${__dirname}/server/SabaiReader.app/Contents/MacOS/SabaiReader", "args": [] }
+  },
+  "tools": [{ "name": "read_page", "description": "Reads one public web page. It cannot press, type, sign in or buy." }],
+  "compatibility": { "platforms": ["darwin"] }
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy / 개인정보처리방침 — Sabai</title>
+<style>body{font-family:-apple-system,sans-serif;max-width:720px;margin:48px auto;padding:0 20px;line-height:1.7;color:#222}h2{margin-top:32px}td,th{border:1px solid #ddd;padding:6px 8px;vertical-align:top}table{border-collapse:collapse}</style></head>
+<body>
+<h1>Privacy Policy</h1>
+<p><a href="#ko" lang="ko">한국어</a></p>
+<p>Effective 2026-12-13 · previous versions: <a href="privacy-2026-12-11.html">2026-12-11</a>, <a href="privacy-2026-12-08.html">2026-12-08</a></p>
+<p>Sabai is a personal assistant that runs only on the user's Mac. Mail and calendar data it reads and Google OAuth tokens are stored only on the user's device and are <strong>never transmitted to or stored on the developer's or any third-party servers.</strong> The developer operates no server and cannot see users' mail.</p>
+<p>Sabai <strong>never sends email.</strong> Only when the user asks and approves an on-screen card does it save a reply draft to the user's Gmail Drafts or add an event to a calendar the user owns. The user can undo either from the app, which deletes only that draft or event.</p>
+<p><strong>Data accessed and why</strong>:
+Gmail read-only (gmail.readonly) — find recurring payments, free-trial end dates, price changes, refunds and expiring points in payment-related mail; list the services the user has signed up for; check new mail every 30 minutes and alert the user on their Mac before a charge; show important new mail in a morning briefing; search mail and summarize a thread when the user asks; check for new mail about a sender or topic at the times the user sets (saved tasks).
+Gmail drafts (gmail.compose) — save a reply draft the user asked for and approved; the user sends it from Gmail; Sabai does not use any send function.
+Calendar (calendar.events.owned) — show today's events (including in the morning briefing), add an event the user asked for and approved, and undo events Sabai added.</p>
+<p><strong>Saved tasks</strong>: the user can keep a question, for example about one sender or about free trials, as a task with a schedule. While Sabai is open and connected, a task only reads mail at the scheduled time, or when the user asks, and shows what is new. It never saves, changes or sends anything in Gmail or Calendar. A task's Mac notification shows only the task's title and the number of new mails. Sabai saves on the user's Mac, in a file readable only by the user: the account, the task's title, the sender's name and address or the topic, the schedule, when it was created and last checked, whether it is paused or has an unread result, and which suggested tasks the user declined. The mails a task finds are not saved in that file. Saved tasks stay on the Mac after Gmail is disconnected; the user can delete each task in the app at any time.</p>
+<p><strong>Use</strong>: solely to provide these features to the user.
+<strong>Storage</strong>: results, alert state, morning briefings and the muted-sender list are saved on the user's Mac in files readable only by the user. The record of drafts and events Sabai created keeps only their type, id and account, never titles or content. Tokens are stored in the macOS Keychain.
+<strong>Sharing</strong>: Google user data is not transferred or sold to anyone, and not used for advertising, credit decisions or AI model training. It is not read by humans.
+<strong>AI</strong>: by default a model running on the user's Mac (the built-in macOS model or a local model the user installed) is used and data does not leave the device. Thread summaries use only the local model and are not produced if no local model is available. If the user connects their own external AI provider, Sabai asks with a confirmation card every time before Google user data is sent to it, and never sends it to providers that may train on inputs.</p>
+<p>Sabai's use and transfer of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<p><strong>Deletion</strong>: disconnecting the account removes the token from the Keychain; files can be deleted from ~/Library/Application Support/UniversalAssistant; the mail watch is turned off with <code>python3 watch.py uninstall</code>; access can be revoked anytime at https://myaccount.google.com/permissions.
+<strong>Data collected by the developer</strong>: none. <strong>Changes</strong>: when this policy changes, the effective date is updated and previous versions stay linked here. <strong>Contact</strong>: hello@sabainow.com</p>
+<hr>
+<div lang="ko" id="ko">
+<h1>개인정보처리방침</h1>
+<p>시행일: 2026-12-13 · 이전 판: <a href="privacy-2026-12-11.html">2026-12-11</a>, <a href="privacy-2026-12-08.html">2026-12-08</a></p>
+
+<h2>1. 요약</h2>
+<p>Sabai(이하 "앱")는 사용자의 Mac에서만 동작하는 개인 비서입니다. 앱이 읽은 메일·일정 데이터와 Google 인증 토큰은 사용자 기기에만 저장되며, <strong>개발자나 제3자의 서버로 전송·저장되지 않습니다.</strong> 개발자는 서버를 운영하지 않으며 사용자의 메일을 볼 수 없습니다.</p>
+<p>앱은 <strong>메일을 보내지 않습니다.</strong> 사용자가 요청하고 화면의 확인 카드에서 승인한 경우에만 답장 초안을 Gmail 임시보관함에 저장하거나, 사용자가 소유한 캘린더에 일정을 추가합니다. 앱이 만든 초안·일정은 사용자가 앱에서 되돌리기로 지울 수 있습니다.</p>
+
+<h2>2. Google 사용자 데이터 사용</h2>
+<table>
+<tr><th>권한</th><th>하는 일</th></tr>
+<tr><td>Gmail 읽기 (gmail.readonly)</td><td>결제 관련 메일에서 정기결제·무료체험 종료일·가격 변경·환불·포인트 소멸을 찾음 / 가입한 서비스 목록 / 새로 온 메일을 30분마다 확인해 결제 전에 맥 알림 / 아침 브리핑의 중요 메일 / 사용자가 요청한 메일 찾기·스레드 요약 / 사용자가 정한 시간에 특정 보낸 사람이나 주제의 새 메일 확인(저장한 작업)</td></tr>
+<tr><td>Gmail 초안 (gmail.compose)</td><td>사용자가 요청·승인한 답장 초안을 임시보관함에 저장. 발송은 사용자가 Gmail에서 직접 함. 앱은 보내기 기능을 쓰지 않음</td></tr>
+<tr><td>캘린더 (calendar.events.owned)</td><td>오늘 일정 보기(아침 브리핑 포함), 사용자가 요청·승인한 일정 추가, 앱이 추가한 일정 되돌리기</td></tr>
+</table>
+<ul>
+<li><strong>사용 목적</strong>: 사용자 본인에게 위 기능을 제공하는 데에만 사용합니다.</li>
+<li><strong>저장</strong>: 분석 결과, 알림 상태, 아침 브리핑, 알림 끄기 목록은 사용자의 Mac에 본인만 읽을 수 있는 파일로 저장됩니다. 앱이 만든 초안·일정의 기록에는 종류·id·계정만 남기며 제목이나 내용은 남기지 않습니다. 인증 토큰은 macOS 키체인에 저장됩니다.</li>
+<li><strong>저장한 작업</strong>: 사용자는 보낸 사람이나 무료체험 같은 주제에 대한 질문을 시간표가 있는 작업으로 남길 수 있습니다. 작업은 Sabai가 열려 있고 연결된 동안 정한 시간이나 사용자가 요청할 때 메일을 읽기만 하고 새 메일을 보여 줍니다. Gmail이나 캘린더에 저장·변경·발송하지 않습니다. 작업의 맥 알림에는 작업 이름과 새 메일 개수만 나옵니다. 사용자의 Mac에 본인만 읽을 수 있는 파일로 계정, 작업 이름, 보낸 사람의 이름과 주소 또는 주제, 시간표, 만든 시각과 마지막 확인 시각, 일시정지·읽지 않은 결과 여부, 사용자가 거절한 작업 제안을 저장합니다. 작업이 찾은 메일은 그 파일에 저장하지 않습니다. Gmail 연결을 해제해도 저장한 작업은 Mac에 남으며, 사용자가 앱에서 언제든지 하나씩 삭제할 수 있습니다.</li>
+<li><strong>공유·전송</strong>: Google 사용자 데이터를 개발자 서버, 광고 회사, 데이터 판매자 등 어떤 제3자에게도 전송하거나 판매하지 않습니다. 광고, 신용 평가, AI 모델 학습에 사용하지 않습니다. 사람이 열람하지 않습니다.</li>
+<li><strong>AI 처리</strong>: 기본은 사용자의 Mac 안에서 도는 모델(macOS 내장 모델 또는 사용자가 설치한 로컬 모델)이며, 이때 데이터는 기기 밖으로 나가지 않습니다. 메일 스레드 요약은 로컬 모델로만 하고, 로컬 모델이 없으면 요약하지 않습니다. 사용자가 외부 AI 서비스를 직접 연결한 경우, Google 사용자 데이터가 그 서비스로 가기 전에 매번 확인 카드로 묻고, 입력을 학습에 쓸 수 있는 서비스에는 보내지 않습니다.</li>
+</ul>
+<p>Sabai's use and transfer of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>3. 삭제</h2>
+<p>앱에서 계정 연결을 해제하면 토큰이 키체인에서 삭제됩니다. 앱이 만든 파일은 사용자의 Mac에서 직접 삭제할 수 있습니다(저장 위치: ~/Library/Application Support/UniversalAssistant). 메일 감시는 <code>python3 watch.py uninstall</code>로 끌 수 있습니다. Google 계정의 <a href="https://myaccount.google.com/permissions">타사 액세스 설정</a>에서 언제든지 권한을 취소할 수 있습니다.</p>
+
+<h2>4. 개발자가 수집하는 정보</h2>
+<p>없음. 앱은 사용 통계, 오류 보고, 분석 도구를 기본으로 보내지 않습니다.</p>
+
+<h2>5. 변경</h2>
+<p>이 방침이 바뀌면 시행일을 고치고 이전 판을 이 페이지에서 계속 볼 수 있게 둡니다. 2026-12-11 판: 초안 저장·일정 추가, 새 메일 알림, 아침 브리핑, 로컬 모델 요약, 외부 AI 연결 시 확인 절차를 추가했습니다. 2026-12-13 판: 저장한 작업 설명을 추가했습니다.</p>
+
+<h2>6. 문의</h2>
+<p>hello@sabainow.com</p>
+
+</div>
+</body></html>

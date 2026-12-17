@@ -1,0 +1,38 @@
+name: Sabai
+options:
+  bundleIdPrefix: com.sabainow
+  deploymentTarget: { iOS: "16.0" }
+targets:
+  Sabai:
+    type: application
+    platform: iOS
+    sources: [Sources, Assets.xcassets, ../Sources/AssistantCore/Link]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.sabainow.Sabai
+        MARKETING_VERSION: 0.1.0
+        CURRENT_PROJECT_VERSION: 1
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: Sabai
+        SWIFT_VERSION: "5.0"
+        DEVELOPMENT_TEAM: 2W2TXJ5M6H
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_ENTITLEMENTS: Sabai.entitlements
+  SabaiLinkTest:
+    type: application
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources: [MacTest, ../Sources/AssistantCore/Link]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.sabainow.Sabai
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_LSUIElement: YES
+        SWIFT_VERSION: "5.0"
+        DEVELOPMENT_TEAM: 2W2TXJ5M6H
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_ENTITLEMENTS: MacTest/LinkTest.entitlements

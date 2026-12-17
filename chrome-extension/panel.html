@@ -1,0 +1,19 @@
+<!doctype html><meta charset="utf-8"><title>Sabai</title>
+<style>
+  :root { color-scheme: light dark; --green: #0B5C4A; --soft: color-mix(in srgb, var(--green) 14%, Canvas); }
+  body { font: 14px/1.45 -apple-system, sans-serif; margin: 0; padding: 14px; }
+  h1 { font-size: 16px; margin: 0 0 2px } p { margin: 4px 0 } .quiet { opacity: .7; font-size: 12px }
+  textarea { box-sizing: border-box; width: 100%; min-height: 64px; font: inherit; padding: 8px; border-radius: 10px; border: 1px solid GrayText; margin: 10px 0 6px }
+  button { font: inherit; font-weight: 600; padding: 7px 14px; border-radius: 10px; border: 1px solid GrayText; background: Canvas; color: CanvasText }
+  button.main { background: var(--green); color: #fff; border-color: var(--green) } button:focus-visible, textarea:focus-visible { outline: 2px solid Highlight }
+  #log { list-style: none; padding: 0; margin: 14px 0 } #log li { padding: 5px 0; overflow-wrap: anywhere }
+  #ask { background: var(--soft); border-radius: 12px; padding: 12px; margin: 10px 0; overflow-wrap: anywhere } #ask ul { margin: 6px 0 10px; padding-left: 18px }
+</style>
+<h1>Sabai</h1>
+<p class="quiet">I can only see this tab, and I ask before I submit anything. Signing in and paying stay with you.</p>
+<label for="task" class="quiet">What should I do here?</label>
+<textarea id="task" placeholder="Return the blue running shoes. They are too small."></textarea>
+<button id="go" class="main">Go</button> <button id="stop" hidden>Stop</button>
+<ul id="log" aria-live="polite"></ul>
+<div id="ask" role="alertdialog" aria-labelledby="question" hidden><strong id="question"></strong><ul id="filled"></ul><button id="yes" class="main">Yes, press it</button> <button id="no">No, stop</button></div>
+<script type="module" src="panel.js"></script>

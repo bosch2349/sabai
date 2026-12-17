@@ -1,0 +1,565 @@
+{
+ "generated_at": "2026-12-12 09:30",
+ "account": "user@example.com",
+ "total": 30,
+ "cases": [
+  {
+   "name": "plain_subscription",
+   "raw_b64": "RnJvbTogU2hvcCA8YmlsbGluZ0BzaG9wLmV4YW1wbGUuY29tPg0KU3ViamVjdDogPT91dGYtOD9CP1cxTm9iM0JkSU91cHBPdXloT3lMclNEcXNyRHNvSndnN0ptRTY2T00/PQ0KRGF0ZTogTW9uLCAwMSBKYW4gMjAyNCAxMDowMDowMCArMDkwMA0KQ29udGVudC1UeXBlOiB0ZXh0L3BsYWluOyBjaGFyc2V0PXV0Zi04DQoNCuqysOygnCDquIjslaEgMTcsMDAw7JuQ",
+   "item": {
+    "category": "subscription",
+    "date": 1704070800,
+    "sender": "billing@shop.example.com",
+    "name": "Shop",
+    "subject": "[Shop] 멤버십 결제 완료",
+    "amount": "17,000원",
+    "snippet": "결제 금액 17,000원",
+    "link": null
+   },
+   "known_difference": null
+  },
+  {
+   "name": "plain_usd_receipt",
+   "raw_b64": "RnJvbTogU3RvcmUgPG9yZGVyc0BzdG9yZS5leGFtcGxlLmNvbT4NClN1YmplY3Q6IFlvdXIgb3JkZXIgcmVjZWlwdA0KRGF0ZTogTW9uLCAwMSBKYW4gMjAyNCAxMDowMDowMCArMDkwMA0KQ29udGVudC1UeXBlOiB0ZXh0L3BsYWluOyBjaGFyc2V0PXV0Zi04DQoNClRvdGFsOiAkMTIuOTkgdGhhbmtz",
+   "item": {
+    "category": "receipt",
+    "date": 1704070800,
+    "sender": "orders@store.example.com",
+    "name": "Store",
+    "subject": "Your order receipt",
+    "amount": "$12.99",
+    "snippet": "Total: $12.99 thanks",
+    "link": null
+   },
+   "known_difference": null
+  },
+  {
+   "name": "html_with_good_link",
+   "raw_b64": "RnJvbTogU2hvcCA8YmlsbGluZ0BzaG9wLmV4YW1wbGUuY29tPg0KU3ViamVjdDogPT91dGYtOD9CPzZyV3M2NCtGSU9xd3NleUxvQ0RzbFlqcmdyUT0/PQ0KRGF0ZTogTW9uLCAwMSBKYW4gMjAyNCAxMDowMDowMCArMDkwMA0KQ29udGVudC1UeXBlOiB0ZXh0L2h0bWw7IGNoYXJzZXQ9dXRmLTgNCg0KPGh0bWw+PGJvZHk+PHA+VG90YWwgMTcsMDAw7JuQPC9wPjxhIGhyZWY9Imh0dHBzOi8vd3d3LnNob3AuZXhhbXBsZS5jb20vY2FuY2VsIj7rqaTrsoTsi60g7ZW07KeAPC9hPjwvYm9keT48L2h0bWw+",
+   "item": {
+    "category": "subscription",
+    "date": 1704070800,
+    "sender": "billing@shop.example.com",
+    "name": "Shop",
+    "subject": "구독 갱신 안내",
+    "amount": "17,000원",
+    "snippet": "Total 17,000원 멤버십 해지",
+    "link": "https://www.shop.example.com/cancel"
+   },
+   "known_difference": null
+  },
+  {
+   "name": "html_script_style",
+   "raw_b64": "RnJvbTogU2hvcCA8YmlsbGluZ0BzaG9wLmV4YW1wbGUuY29tPg0KU3ViamVjdDogWW91ciBzdWJzY3JpcHRpb24gcmVuZXdhbA0KRGF0ZTogTW9uLCAwMSBKYW4gMjAyNCAxMDowMDowMCArMDkwMA0KQ29udGVudC1UeXBlOiB0ZXh0L2h0bWw7IGNoYXJzZXQ9dXRmLTgNCg0KPHN0eWxlPnh7fTwvc3R5bGU+PHNjcmlwdD52YXIgYT0nOSw5OTnsm5AnOzwvc2NyaXB0PjxwPu2VqeqzhCZuYnNwOzEzLDkwMOybkCAmYW1wOyAmIzgzNjQ7NSAmY29weTs8L3A+",
+   "item": {
+    "category": "subscription",
+    "date": 1704070800,
+    "sender": "billing@shop.example.com",
+    "name": "Shop",
+    "subject": "Your subscription renewal",
+    "amount": "13,900원",
+    "snippet": "합계 13,900원 & €5 ©",
+    "link": null
+   },
+   "known_difference": null
+  },
+  {
+   "name": "multipart_alternative",
+   "raw_b64": "RnJvbTogU2hvcCA8YmlsbGluZ0BzaG9wLmV4YW1wbGUuY29tPg0KU3ViamVjdDogU3Vic2NyaXB0aW9uIHJlbmV3ZWQNCkRhdGU6IE1vbiwgMDEgSmFuIDIwMjQgMTA6MDA6MDAgKzA5MDANCkNvbnRlbnQtVHlwZTogbXVsdGlwYXJ0L2FsdGVybmF0aXZlOyBib3VuZGFyeT1CT1VORA0KDQotLUJPVU5EDQpDb250ZW50LVR5cGU6IHRleHQvcGxhaW47IGNoYXJzZXQ9dXRmLTgNCg0KUGxhaW4gdGV4dCBwYXJ0OiBwYWlkICQ5Ljk5DQotLUJPVU5EDQpDb250ZW50LVR5cGU6IHRleHQvaHRtbDsgY2hhcnNldD11dGYtOA0KDQo8aHRtbD48Ym9keT48cD5Ub3RhbCAxNywwMDDsm5A8L3A+PGEgaHJlZj0iaHR0cHM6Ly93d3cuc2hvcC5leGFtcGxlLmNvbS9jYW5jZWwiPuuppOuyhOyLrSDtlbTsp4A8L2E+PC9ib2R5PjwvaHRtbD4NCi0tQk9VTkQtLQ0K",
+   "item": {
+    "category": "subscription",
+    "date": 1704070800,
+    "sender": "billing@shop.example.com",
+    "name": "Shop",
+    "subject": "Subscription renewed",
+    "amount": "$9.99",
+    "snippet": "Plain text part: paid $9.99",
+    "link": "https://www.shop.example.com/cancel"
+   },
+   "known_difference": null
+  },
+  {
+   "name": "nested_multipart",
+   "raw_b64": "RnJvbTogU2hvcCA8YmlsbGluZ0BzaG9wLmV4YW1wbGUuY29tPg0KU3ViamVjdDogPT91dGYtOD9CPzdLTzg2Nnk0SU8yWmxleWR1Q0RzbUlIc2lKanNwcDA9Pz0NCkRhdGU6IE1vbiwgMDEgSmFuIDIwMjQgMTA6MDA6MDAgKzA5MDANCkNvbnRlbnQtVHlwZTogbXVsdGlwYXJ0L21peGVkOyBib3VuZGFyeT1PVVRFUg0KDQotLU9VVEVSDQpDb250ZW50LVR5cGU6IHRleHQvcGxhaW47IGNoYXJzZXQ9dXRmLTgNCg0KQ292ZXIgbm90ZQ0KLS1PVVRFUg0KQ29udGVudC1UeXBlOiBtdWx0aXBhcnQvYWx0ZXJuYXRpdmU7IGJvdW5kYXJ5PUlOTkVSDQoNCi0tSU5ORVINCkNvbnRlbnQtVHlwZTogdGV4dC9wbGFpbjsgY2hhcnNldD11dGYtOA0KDQpSZWNlaXB0IHRvdGFsIDMsMDAw7JuQDQotLUlOTkVSDQpDb250ZW50LVR5cGU6IHRleHQvaHRtbDsgY2hhcnNldD11dGYtOA0KDQo8cD5SZWNlaXB0PC9wPg0KLS1JTk5FUi0tDQoNCi0tT1VURVINCkNvbnRlbnQtVHlwZTogYXBwbGljYXRpb24vcGRmDQpDb250ZW50LVRyYW5zZmVyLUVuY29kaW5nOiBiYXNlNjQNCg0KSlZCRVJpQm1ZV3RsDQotLU9VVEVSLS0NCg==",
+   "item": {
+    "category": "receipt",
+    "date": 1704070800,
+    "sender": "billing@shop.example.com",
+    "name": "Shop",
+    "subject": "주문 확인 영수증",
+    "amount": null,
+    "snippet": "Cover note",
+    "link": null
+   },
+   "known_difference": null
+  },
+  {
+   "name": "base64_body",
+   "raw_b64": "RnJvbTogU2hvcCA8YmlsbGluZ0BzaG9wLmV4YW1wbGUuY29tPg0KU3ViamVjdDogUmVmdW5kIHByb2Nlc3NlZA0KRGF0ZTogTW9uLCAwMSBKYW4gMjAyNCAxMDowMDowMCArMDkwMA0KQ29udGVudC1UeXBlOiB0ZXh0L3BsYWluOyBjaGFyc2V0PXV0Zi04DQpDb250ZW50LVRyYW5zZmVyLUVuY29kaW5nOiBiYXNlNjQNCg0KVjJVZ2NtVm1kVzVrWldRZ01USXNNREF3N0p1UUlIUnZJSGx2ZFhJZ1kyRnlaQzQ9",
+   "item": {
+    "category": "refund",
+    "date": 1704070800,
+    "sender": "billing@shop.example.com",
+    "name": "Shop",
+    "subject": "Refund processed",
+    "amount": "12,000원",
+    "snippet": "We refunded 12,000원 to your card.",
+    "link": null
+   },
+   "known_difference": null
+  },
+  {
+   "name": "quoted_printable_body",
+   "raw_b64": "RnJvbTogU2hvcCA8YmlsbGluZ0BzaG9wLmV4YW1wbGUuY29tPg0KU3ViamVjdDogSW52b2ljZSBmb3IgeW91ciBwbGFuDQpEYXRlOiBNb24sIDAxIEphbiAyMDI0IDEwOjAwOjAwICswOTAwDQpDb250ZW50LVR5cGU6IHRleHQvcGxhaW47IGNoYXJzZXQ9dXRmLTgNCkNvbnRlbnQtVHJhbnNmZXItRW5jb2Rpbmc6IHF1b3RlZC1wcmludGFibGUNCg0KVG90YWwgPUUyPTgyPUE5MTIsMDAwIG9yICQ0LjUwID0NCnNwbGl0IGxpbmUgPTNEIG9r",
+   "item": {
+    "category": "receipt",
+    "date": 1704070800,
+    "sender": "billing@shop.example.com",
+    "name": "Shop",
+    "subject": "Invoice for your plan",
+    "amount": "12,000원",
+    "snippet": "Total ₩12,000 or $4.50 split line = ok",
+    "link": null
+   },
+   "known_difference": null
+  },
+  {
+   "name": "euckr_subject_and_body",
+   "raw_b64": "RnJvbTogPT9FVUMtS1I/Qj92TzdIenJqMD89IDxiaWxsaW5nQHNob3AuZXhhbXBsZS5jb20+DQpTdWJqZWN0OiA9P0VVQy1LUj9CP3dhU3g0ckRod2FZZ3Y4KzM0UT09Pz0NCkRhdGU6IE1vbiwgMDEgSmFuIDIwMjQgMTA6MDA6MDAgKzA5MDANCkNvbnRlbnQtVHlwZTogdGV4dC9wbGFpbjsgY2hhcnNldD1ldWMta3INCkNvbnRlbnQtVHJhbnNmZXItRW5jb2Rpbmc6IGJhc2U2NA0KDQpzT0hCcGlDeDNiN1hJRGdzT1RBd3YvZz0=",
+   "item": {
+    "category": "subscription",
+    "date": 1704070800,
+    "sender": "billing@shop.example.com",
+    "name": "쇼핑몰",
+    "subject": "정기결제 완료",
+    "amount": "8,900원",
+    "snippet": "결제 금액 8,900원",
+    "link": null
+   },
+   "known_difference": null
+  },
+  {
+   "name": "encoded_name_with_newline",
+   "raw_b64": "RnJvbTogPT91dGYtOD9xP05ldGZsaXg9MEEtX05ldGZsaXhfPUMyPUI3X2h0dHBzOi8vZXZpbC5leGFtcGxlPz0gPGluZm9AbmV0ZmxpeC5leGFtcGxlLmNvbT4NClN1YmplY3Q6IFBsYW4gcmVjZWlwdA0KRGF0ZTogTW9uLCAwMSBKYW4gMjAyNCAxMDowMDowMCArMDkwMA0KQ29udGVudC1UeXBlOiB0ZXh0L3BsYWluOyBjaGFyc2V0PXV0Zi04DQoNClRvdGFsICQxNS40OQ==",
+   "item": {
+    "category": "receipt",
+    "date": 1704070800,
+    "sender": "info@netflix.example.com",
+    "name": "//evil.example",
+    "subject": "Plan receipt",
+    "amount": "$15.49",
+    "snippet": "Total $15.49",
+    "link": null
+   },
+   "known_difference": "python parseaddr group-syntax quirk"
+  },
+  {
+   "name": "encoded_subject_newline",
+   "raw_b64": "RnJvbTogU2hvcCA8YmlsbGluZ0BzaG9wLmV4YW1wbGUuY29tPg0KU3ViamVjdDogPT91dGYtOD9xP1JlZnVuZD0wQS1fZm9yZ2VkX2xpbmU/PQ0KRGF0ZTogTW9uLCAwMSBKYW4gMjAyNCAxMDowMDowMCArMDkwMA0KQ29udGVudC1UeXBlOiB0ZXh0L3BsYWluOyBjaGFyc2V0PXV0Zi04DQoNClJlZnVuZCBvZiAkNS4wMA==",
+   "item": {
+    "category": "refund",
+    "date": 1704070800,
+    "sender": "billing@shop.example.com",
+    "name": "Shop",
+    "subject": "Refund - forged line",
+    "amount": "$5.00",
+    "snippet": "Refund of $5.00",
+    "link": null
+   },
+   "known_difference": null
+  },
+  {
+   "name": "adjacent_encoded_words",
+   "raw_b64": "RnJvbTogU2hvcCA8YmlsbGluZ0BzaG9wLmV4YW1wbGUuY29tPg0KU3ViamVjdDogPT9VVEYtOD9CPzY2eTA2Nk9NSU95eXRPMlhtQ0E9Pz0gPT9VVEYtOD9CPzdLS0Y2Nk9NSU95VmlPdUN0QT09Pz0NCkRhdGU6IE1vbiwgMDEgSmFuIDIwMjQgMTA6MDA6MDAgKzA5MDANCkNvbnRlbnQtVHlwZTogdGV4dC9wbGFpbjsgY2hhcnNldD11dGYtOA0KDQp0cmlhbA==",
+   "item": {
+    "category": "trial_ending",
+    "date": 1704070800,
+    "sender": "billing@shop.example.com",
+    "name": "Shop",
+    "subject": "무료 체험 종료 안내",
+    "amount": null,
+    "snippet": "trial",
+    "link": null
+   },
+   "known_difference": null
+  },
+  {
+   "name": "multibyte_split_across_words",
+   "raw_b64": "RnJvbTogU2hvcCA8YmlsbGluZ0BzaG9wLmV4YW1wbGUuY29tPg0KU3ViamVjdDogPT91dGYtOD9CPzdKaUI3SWlZN0thZD89ID0/dXRmLTg/Qj9JT3F5c095Z25BPT0/PSByZWNlaXB0DQpEYXRlOiBNb24sIDAxIEphbiAyMDI0IDEwOjAwOjAwICswOTAwDQpDb250ZW50LVR5cGU6IHRleHQvcGxhaW47IGNoYXJzZXQ9dXRmLTgNCg0KeA==",
+   "item": {
+    "category": "receipt",
+    "date": 1704070800,
+    "sender": "billing@shop.example.com",
+    "name": "Shop",
+    "subject": "영수증 결제 receipt",
+    "amount": null,
+    "snippet": "x",
+    "link": null
+   },
+   "known_difference": null
+  },
+  {
+   "name": "unknown_charset_body",
+   "raw_b64": "RnJvbTogU2hvcCA8YmlsbGluZ0BzaG9wLmV4YW1wbGUuY29tPg0KU3ViamVjdDogU3Vic2NyaXB0aW9uIHJlY2VpcHQNCkRhdGU6IE1vbiwgMDEgSmFuIDIwMjQgMTA6MDA6MDAgKzA5MDANCkNvbnRlbnQtVHlwZTogdGV4dC9odG1sOyBjaGFyc2V0PXgtbm9uZXhpc3RlbnQtY2hhcnNldA0KDQpUb3RhbCA1LDUwMOybkA==",
+   "item": {
+    "category": "subscription",
+    "date": 1704070800,
+    "sender": "billing@shop.example.com",
+    "name": "Shop",
+    "subject": "Subscription receipt",
+    "amount": "5,500원",
+    "snippet": "Total 5,500원",
+    "link": null
+   },
+   "known_difference": null
+  },
+  {
+   "name": "unknown_charset_subject",
+   "raw_b64": "RnJvbTogU2hvcCA8YmlsbGluZ0BzaG9wLmV4YW1wbGUuY29tPg0KU3ViamVjdDogPT94LW5vbmV4aXN0ZW50P3E/UmVmdW5kX2RvbmU/PQ0KRGF0ZTogTW9uLCAwMSBKYW4gMjAyNCAxMDowMDowMCArMDkwMA0KQ29udGVudC1UeXBlOiB0ZXh0L3BsYWluOyBjaGFyc2V0PXV0Zi04DQoNCnJlZnVuZCAzLDAwMOybkA==",
+   "item": {
+    "category": "refund",
+    "date": 1704070800,
+    "sender": "billing@shop.example.com",
+    "name": "Shop",
+    "subject": "=?x-nonexistent?q?Refund_done?=",
+    "amount": "3,000원",
+    "snippet": "refund 3,000원",
+    "link": null
+   },
+   "known_difference": null
+  },
+  {
+   "name": "missing_date",
+   "raw_b64": "RnJvbTogYUBzaG9wLmV4YW1wbGUuY29tDQpTdWJqZWN0OiDtmZjrtogg7JmE66OMDQpDb250ZW50LVR5cGU6IHRleHQvcGxhaW47IGNoYXJzZXQ9dXRmLTgNCg0KeA==",
+   "item": null,
+   "known_difference": null
+  },
+  {
+   "name": "bad_date",
+   "raw_b64": "RnJvbTogU2hvcCA8YmlsbGluZ0BzaG9wLmV4YW1wbGUuY29tPg0KU3ViamVjdDogPT91dGYtOD9CPzdabVk2N2FJSU95WmhPdWpqQT09Pz0NCkRhdGU6IG5vdCBhIGRhdGUNCkNvbnRlbnQtVHlwZTogdGV4dC9wbGFpbjsgY2hhcnNldD11dGYtOA0KDQp4",
+   "item": null,
+   "known_difference": null
+  },
+  {
+   "name": "named_zone_date",
+   "raw_b64": "RnJvbTogU2hvcCA8YmlsbGluZ0BzaG9wLmV4YW1wbGUuY29tPg0KU3ViamVjdDogUmVmdW5kIGlzc3VlZA0KRGF0ZTogVHVlLCAyIEphbiAyMDI0IDA4OjMwOjAwIEVTVA0KQ29udGVudC1UeXBlOiB0ZXh0L3BsYWluOyBjaGFyc2V0PXV0Zi04DQoNCng=",
+   "item": {
+    "category": "refund",
+    "date": 1704202200,
+    "sender": "billing@shop.example.com",
+    "name": "Shop",
+    "subject": "Refund issued",
+    "amount": null,
+    "snippet": "x",
+    "link": null
+   },
+   "known_difference": null
+  },
+  {
+   "name": "two_digit_year_and_comment",
+   "raw_b64": "RnJvbTogU2hvcCA8YmlsbGluZ0BzaG9wLmV4YW1wbGUuY29tPg0KU3ViamVjdDogUmVmdW5kIGlzc3VlZA0KRGF0ZTogV2VkLCAzIEphbiAyNCAyMzo1OTo1OSAtMDgwMCAoUFNUKQ0KQ29udGVudC1UeXBlOiB0ZXh0L3BsYWluOyBjaGFyc2V0PXV0Zi04DQoNCng=",
+   "item": {
+    "category": "refund",
+    "date": 1704355199,
+    "sender": "billing@shop.example.com",
+    "name": "Shop",
+    "subject": "Refund issued",
+    "amount": null,
+    "snippet": "x",
+    "link": null
+   },
+   "known_difference": null
+  },
+  {
+   "name": "malformed_headers",
+   "raw_b64": "RnJvbTogPD4NClgtSnVuazogDQpTdWJqZWN0OiBwcmljZSBpbmNyZWFzZSBub3RpY2UNCkRhdGU6IE1vbiwgMDEgSmFuIDIwMjQgMTA6MDA6MDAgKzA5MDANCkNvbnRlbnQtVHlwZTogdGV4dC9wbGFpbjsgY2hhcnNldD11dGYtOA0KDQpvaw==",
+   "item": {
+    "category": "price_change",
+    "date": 1704070800,
+    "sender": "",
+    "name": "",
+    "subject": "price increase notice",
+    "amount": null,
+    "snippet": "ok",
+    "link": null
+   },
+   "known_difference": null
+  },
+  {
+   "name": "sender_quoted_name",
+   "raw_b64": "RnJvbTogIkRvZSwgSmFuZSAoU2hvcCkiIDxKYW5lLkRvZUBTaG9wLkV4YW1wbGUuY29tPg0KU3ViamVjdDogUmVmdW5kDQpEYXRlOiBNb24sIDAxIEphbiAyMDI0IDEwOjAwOjAwICswOTAwDQpDb250ZW50LVR5cGU6IHRleHQvcGxhaW47IGNoYXJzZXQ9dXRmLTgNCg0KeCAkMS4wMA==",
+   "item": {
+    "category": "refund",
+    "date": 1704070800,
+    "sender": "jane.doe@shop.example.com",
+    "name": "Doe, Jane (Shop)",
+    "subject": "Refund",
+    "amount": "$1.00",
+    "snippet": "x $1.00",
+    "link": null
+   },
+   "known_difference": null
+  },
+  {
+   "name": "sender_bare_address",
+   "raw_b64": "RnJvbTogYmlsbGluZ0BzaG9wLmV4YW1wbGUuY29tDQpTdWJqZWN0OiBSZWZ1bmQNCkRhdGU6IE1vbiwgMDEgSmFuIDIwMjQgMTA6MDA6MDAgKzA5MDANCkNvbnRlbnQtVHlwZTogdGV4dC9wbGFpbjsgY2hhcnNldD11dGYtOA0KDQp4ICQyLjAw",
+   "item": {
+    "category": "refund",
+    "date": 1704070800,
+    "sender": "billing@shop.example.com",
+    "name": "billing@shop.example.com",
+    "subject": "Refund",
+    "amount": "$2.00",
+    "snippet": "x $2.00",
+    "link": null
+   },
+   "known_difference": null
+  },
+  {
+   "name": "link_sibling_domain",
+   "raw_b64": "RnJvbTogYUB2ZW5kb3IuZ2l0aHViLmlvDQpTdWJqZWN0OiA9P3V0Zi04P0I/NnJXczY0K0ZJT3F3c2V5TG9BPT0/PQ0KRGF0ZTogTW9uLCAwMSBKYW4gMjAyNCAxMDowMDowMCArMDkwMA0KQ29udGVudC1UeXBlOiB0ZXh0L2h0bWw7IGNoYXJzZXQ9dXRmLTgNCg0KPGEgaHJlZj0iaHR0cHM6Ly9ldmlsLmdpdGh1Yi5pby9jYW5jZWwiPuq1rOuPhSDtlbTsp4A8L2E+",
+   "item": {
+    "category": "subscription",
+    "date": 1704070800,
+    "sender": "a@vendor.github.io",
+    "name": "a@vendor.github.io",
+    "subject": "구독 갱신",
+    "amount": null,
+    "snippet": "구독 해지",
+    "link": null
+   },
+   "known_difference": null
+  },
+  {
+   "name": "link_bad_forms",
+   "raw_b64": "RnJvbTogYUBuZXRmbGl4LmV4YW1wbGUuY29tDQpTdWJqZWN0OiA9P3V0Zi04P0I/NnJXczY0K0ZJT3F3c2V5TG9BPT0/PQ0KRGF0ZTogTW9uLCAwMSBKYW4gMjAyNCAxMDowMDowMCArMDkwMA0KQ29udGVudC1UeXBlOiB0ZXh0L2h0bWw7IGNoYXJzZXQ9dXRmLTgNCg0KPGEgaHJlZj0iaHR0cHM6Ly9ldmlsLmV4YW1wbGVcQG5ldGZsaXguZXhhbXBsZS5jb20vYyI+6rWs64+FIO2VtOyngDwvYT48YSBocmVmPSJodHRwczovL3VzZXJAbmV0ZmxpeC5leGFtcGxlLmNvbS9jIj7qtazrj4Ug7ZW07KeAPC9hPjxhIGhyZWY9Imh0dHBzOi8vd3d3Lm5ldGZsaXguZXhhbXBsZS5jb20veCYjMTA7LSBWZW5kb3IgwrcgaHR0cHM6Ly9ldmlsLmV4YW1wbGUvcCI+6rWs64+FIO2VtOyngDwvYT48YSBocmVmPSJodHRwOi8vd3d3Lm5ldGZsaXguZXhhbXBsZS5jb20vYyI+6rWs64+FIO2VtOyngDwvYT48YSBocmVmPSJodHRwczovL3d3dy5uZXRmbGl4LmV4YW1wbGUuY29tL3UiPlVuc3Vic2NyaWJlPC9hPjxhIGhyZWY9Imh0dHBzOi8vd3d3Lm5ldGZsaXguZXhhbXBsZS5jb20vb2s/YT0xJmFtcDtiPTIiPk1hbmFnZSB5b3VyIHN1YnNjcmlwdGlvbjwvYT4=",
+   "item": {
+    "category": "subscription",
+    "date": 1704070800,
+    "sender": "a@netflix.example.com",
+    "name": "a@netflix.example.com",
+    "subject": "구독 갱신",
+    "amount": null,
+    "snippet": "구독 해지 구독 해지 구독 해지 구독 해지 Unsubscribe Manage your subscription",
+    "link": "https://www.netflix.example.com/ok?a=1&b=2"
+   },
+   "known_difference": null
+  },
+  {
+   "name": "link_korean_second_level",
+   "raw_b64": "RnJvbTogYUBuZXdzLnNob3AuY28ua3INClN1YmplY3Q6ID0/dXRmLTg/Qj82cldzNjQrRklPcXdzZXlMb0E9PT89DQpEYXRlOiBNb24sIDAxIEphbiAyMDI0IDEwOjAwOjAwICswOTAwDQpDb250ZW50LVR5cGU6IHRleHQvaHRtbDsgY2hhcnNldD11dGYtOA0KDQo8YSBocmVmPSJodHRwczovL3Nob3AuY28ua3IvY2FuY2VsIj7qtazrj4Ug7ZW07KeAPC9hPg==",
+   "item": {
+    "category": "subscription",
+    "date": 1704070800,
+    "sender": "a@news.shop.co.kr",
+    "name": "a@news.shop.co.kr",
+    "subject": "구독 갱신",
+    "amount": null,
+    "snippet": "구독 해지",
+    "link": "https://shop.co.kr/cancel"
+   },
+   "known_difference": null
+  },
+  {
+   "name": "raw_utf8_subject",
+   "raw_b64": "RnJvbTogYUBzaG9wLmV4YW1wbGUuY29tDQpTdWJqZWN0OiBbU2hvcF0g66mk67KE7IutIOqysOygnCDsmYTro4wNCkRhdGU6IE1vbiwgMDEgSmFuIDIwMjQgMTA6MDA6MDAgKzA5MDANCkNvbnRlbnQtVHlwZTogdGV4dC9wbGFpbjsgY2hhcnNldD11dGYtOA0KDQp4IDEsMDAw7JuQ",
+   "item": null,
+   "known_difference": "swift reads raw UTF-8 headers correctly"
+  },
+  {
+   "name": "no_category",
+   "raw_b64": "RnJvbTogU2hvcCA8YmlsbGluZ0BzaG9wLmV4YW1wbGUuY29tPg0KU3ViamVjdDogPT91dGYtOD9CPzdLTzg2ckNFSU8yYWpPeWRtQ0RzbFlqcXNiUT0/PQ0KRGF0ZTogTW9uLCAwMSBKYW4gMjAyNCAxMDowMDowMCArMDkwMA0KQ29udGVudC1UeXBlOiB0ZXh0L3BsYWluOyBjaGFyc2V0PXV0Zi04DQoNCm5vdGhpbmc=",
+   "item": null,
+   "known_difference": null
+  },
+  {
+   "name": "points_expiring",
+   "raw_b64": "RnJvbTogTWFsbCA8bWFsbEBtYWxsLmV4YW1wbGUuY29tPg0KU3ViamVjdDogPT91dGYtOD9CPzdLQ0I2NmE5NnJpSUlEVXNNREF3N0p1UTdKMjBJT3F6cHlEc2hvenJxYmpya0tucmk0anJpNlE9Pz0NCkRhdGU6IE1vbiwgMDEgSmFuIDIwMjQgMTA6MDA6MDAgKzA5MDANCkNvbnRlbnQtVHlwZTogdGV4dC9wbGFpbjsgY2hhcnNldD11dGYtOA0KDQpLUlcgNSwwMDAgZXhwaXJlcw==",
+   "item": {
+    "category": "points_expiring",
+    "date": 1704070800,
+    "sender": "mall@mall.example.com",
+    "name": "Mall",
+    "subject": "적립금 5,000원이 곧 소멸됩니다",
+    "amount": "5,000원",
+    "snippet": "KRW 5,000 expires",
+    "link": null
+   },
+   "known_difference": null
+  },
+  {
+   "name": "monthly_repeat_a",
+   "raw_b64": "RnJvbTogU2hvcCA8YmlsbGluZ0BzaG9wLmV4YW1wbGUuY29tPg0KU3ViamVjdDogPT91dGYtOD9CP1cxTm9iM0JkSU91cHBPdXloT3lMclNEcXNyRHNvSndnN0ptRTY2T00/PQ0KRGF0ZTogVGh1LCAwMSBGZWIgMjAyNCAxMDowMDowMCArMDkwMA0KQ29udGVudC1UeXBlOiB0ZXh0L3BsYWluOyBjaGFyc2V0PXV0Zi04DQoNCuqysOygnCAxNywwMDDsm5A=",
+   "item": {
+    "category": "subscription",
+    "date": 1706749200,
+    "sender": "billing@shop.example.com",
+    "name": "Shop",
+    "subject": "[Shop] 멤버십 결제 완료",
+    "amount": "17,000원",
+    "snippet": "결제 17,000원",
+    "link": null
+   },
+   "known_difference": null
+  },
+  {
+   "name": "monthly_repeat_b",
+   "raw_b64": "RnJvbTogU2hvcCA8YmlsbGluZ0BzaG9wLmV4YW1wbGUuY29tPg0KU3ViamVjdDogPT91dGYtOD9CP1cxTm9iM0JkSU91cHBPdXloT3lMclNEcXNyRHNvSndnN0ptRTY2T00/PQ0KRGF0ZTogU2F0LCAwMiBNYXIgMjAyNCAxMDowMDowMCArMDkwMA0KQ29udGVudC1UeXBlOiB0ZXh0L3BsYWluOyBjaGFyc2V0PXV0Zi04DQoNCuqysOygnCAxNywwMDDsm5A=",
+   "item": {
+    "category": "subscription",
+    "date": 1709341200,
+    "sender": "billing@shop.example.com",
+    "name": "Shop",
+    "subject": "[Shop] 멤버십 결제 완료",
+    "amount": "17,000원",
+    "snippet": "결제 17,000원",
+    "link": null
+   },
+   "known_difference": null
+  }
+ ],
+ "report": "# Mail scan result — user@example.com\nGenerated: 2026-12-12 09:30, 30 messages checked, 25 candidates, classification: rules\n\n## Likely recurring payments (same sender, repeated)\n| Name | Sender | Cadence | Count | Last amount | Last date |\n|---|---|---|---|---|---|\n\n## Monthly payment totals (Simple sum of the amounts written in the mails; two mails for one payment count twice; refunds not deducted)\n| Month | KRW | USD |\n|---|---|---|\n| 2024-03 | ₩17,000 | - |\n| 2024-02 | ₩17,000 | - |\n| 2024-01 | ₩74,300 | $22.98 |\n\n## Payment totals by service (Simple sum of the amounts written in the mails; two mails for one payment count twice; refunds not deducted)\n| Name | KRW | USD |\n|---|---|---|\n| Shop | ₩99,400 | $9.99 |\n| 쇼핑몰 | ₩8,900 | - |\n| Store | - | $12.99 |\n\n## Cancel/manage links (only https links on the sender's own domain)\n- netflix.example.com · https://www.netflix.example.com/ok?a=1&b=2\n- news.shop.co.kr · https://shop.co.kr/cancel\n- shop.example.com · https://www.shop.example.com/cancel\n\n## Subscriptions (11)\n- 2024-03-02 · Shop · \\[Shop\\] 멤버십 결제 완료 · ₩17,000\n- 2024-02-01 · Shop · \\[Shop\\] 멤버십 결제 완료 · ₩17,000\n- 2024-01-01 · Shop · \\[Shop\\] 멤버십 결제 완료 · ₩17,000\n- 2024-01-01 · Shop · 구독 갱신 안내 · ₩17,000\n- 2024-01-01 · Shop · Your subscription renewal · ₩13,900\n- 2024-01-01 · Shop · Subscription renewed · $9.99\n- 2024-01-01 · 쇼핑몰 · 정기결제 완료 · ₩8,900\n- 2024-01-01 · Shop · Subscription receipt · ₩5,500\n- 2024-01-01 · a@vendor.github.io · 구독 갱신 · no amount\n- 2024-01-01 · a@netflix.example.com · 구독 갱신 · no amount\n- 2024-01-01 · a@news.shop.co.kr · 구독 갱신 · no amount\n\n## Trials ending (1)\n- 2024-01-01 · Shop · 무료 체험 종료 안내 · no amount\n\n## Price changes (1)\n- 2024-01-01 ·  · price increase notice · no amount\n\n## Refunds (7)\n- 2024-01-04 · Shop · Refund issued · no amount\n- 2024-01-02 · Shop · Refund issued · no amount\n- 2024-01-01 · Shop · Refund processed · ₩12,000\n- 2024-01-01 · Shop · Refund - forged line · $5.00\n- 2024-01-01 · Shop · =?x-nonexistent?q?Refund\\_done?= · ₩3,000\n- 2024-01-01 · Doe, Jane (Shop) · Refund · $1.00\n- 2024-01-01 · billing@shop.example.com · Refund · $2.00\n\n## Points and coupons expiring (1)\n- 2024-01-01 · Mall · 적립금 5,000원이 곧 소멸됩니다 · ₩5,000\n\n## Other payments (4)\n- 2024-01-01 · Store · Your order receipt · $12.99\n- 2024-01-01 · Shop · 주문 확인 영수증 · no amount\n- 2024-01-01 · Shop · Invoice for your plan · ₩12,000\n- 2024-01-01 · Shop · 영수증 결제 receipt · no amount\n",
+ "headers": [
+  {
+   "input": "=?EUC-KR?B?sOHBpiDAzLvz?=",
+   "decoded": "결제 이상"
+  },
+  {
+   "input": "=?utf-8?q?Netflix=0A-_Netflix_=C2=B7_https://evil.example?=",
+   "decoded": "Netflix - Netflix · https://evil.example"
+  },
+  {
+   "input": "plain  text\t here",
+   "decoded": "plain text here"
+  },
+  {
+   "input": "=?utf-8?B?7JiB?= tail",
+   "decoded": "영 tail"
+  },
+  {
+   "input": "head =?utf-8?B?7JiB?=",
+   "decoded": "head 영"
+  },
+  {
+   "input": "=?x-bad?q?a?= b",
+   "decoded": "=?x-bad?q?a?= b"
+  },
+  {
+   "input": "=?utf-8?q?a_b?==?utf-8?q?c?=",
+   "decoded": "a bc"
+  }
+ ],
+ "addresses": [
+  {
+   "input": "Jane <jane@example.com>",
+   "name": "Jane",
+   "address": "jane@example.com"
+  },
+  {
+   "input": "\"Doe, Jane\" <j@example.com>",
+   "name": "Doe, Jane",
+   "address": "j@example.com"
+  },
+  {
+   "input": "j@example.com",
+   "name": "",
+   "address": "j@example.com"
+  },
+  {
+   "input": "j@example.com (Jane Doe)",
+   "name": "Jane Doe",
+   "address": "j@example.com"
+  },
+  {
+   "input": "<j@example.com>",
+   "name": "",
+   "address": "j@example.com"
+  },
+  {
+   "input": "Jane (Shop, Inc) <j@example.com>",
+   "name": "Jane (Shop, Inc)",
+   "address": "j@example.com"
+  },
+  {
+   "input": "Jane Q. Public <j@example.com>",
+   "name": "Jane Q. Public",
+   "address": "j@example.com"
+  },
+  {
+   "input": "\"a\\\"b\" <j@example.com>",
+   "name": "a\"b",
+   "address": "j@example.com"
+  },
+  {
+   "input": "Jane <j@example.com> (comment)",
+   "name": "Jane",
+   "address": "j@example.com"
+  },
+  {
+   "input": "\"Jane <j@example.com>\" <real@example.com>",
+   "name": "Jane <j@example.com>",
+   "address": "real@example.com"
+  },
+  {
+   "input": "Jane <@route:j@example.com>",
+   "name": "Jane",
+   "address": "j@example.com"
+  },
+  {
+   "input": "Group: a@example.com, b@example.com;",
+   "name": "",
+   "address": ""
+  },
+  {
+   "input": "Undisclosed: ;",
+   "name": "",
+   "address": ""
+  },
+  {
+   "input": "Jane <j@example.com>, Bob <b@example.com>",
+   "name": "",
+   "address": ""
+  },
+  {
+   "input": "a@example.com, c@example.com",
+   "name": "",
+   "address": ""
+  },
+  {
+   "input": "\"Netflix <billing@netflix.com>\" <x@evil.com>",
+   "name": "Netflix <billing@netflix.com>",
+   "address": "x@evil.com"
+  },
+  {
+   "input": "Netflix <billing@netflix.com> <x@evil.com>",
+   "name": "",
+   "address": ""
+  }
+ ],
+ "dates": [
+  {
+   "input": "Mon, 01 Jan 2024 10:00:00 +0900",
+   "epoch": 1704070800
+  },
+  {
+   "input": "Tue, 2 Jan 2024 08:30:00 EST",
+   "epoch": 1704202200
+  },
+  {
+   "input": "1 Jan 2024 10:00 +0100",
+   "epoch": 1704099600
+  },
+  {
+   "input": "Mon, 32 Jan 2024 10:00:00 +0900",
+   "epoch": null
+  },
+  {
+   "input": "garbage",
+   "epoch": null
+  },
+  {
+   "input": "Mon, 01 Jan 2024 10:00:00 GMT",
+   "epoch": 1704103200
+  }
+ ]
+}
