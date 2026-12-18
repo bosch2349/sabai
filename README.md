@@ -53,4 +53,4 @@ Open an issue. For a security problem, write to hello@sabainow.com instead and d
 
 ## License
 
-[Apache-2.0](LICENSE)
+[Apache-2.0](LICENSE). The name Sabai, the elephant and the logo are not part of the license: see [TRADEMARKS.md](TRADEMARKS.md).
